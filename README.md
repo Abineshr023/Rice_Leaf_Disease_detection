@@ -1,4 +1,4 @@
-# Rice Leaf Disease Prediction Using Deep Learning
+# Rice Leaf Disease Detection Using Deep Learning
 
 ## Project Description
 Developed a deep learning-based image classification system to identify rice leaf diseases from images using the ResNet-50 Convolutional Neural Network (CNN) architecture. The model classifies rice leaf images into four categories: **Bacterial Blight, Brown Spot, Leaf Blast, and Healthy**, helping identify potential crop diseases at an early stage.
